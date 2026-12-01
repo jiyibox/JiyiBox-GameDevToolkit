@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 微软商店官方安装（Microsoft Store）
+    url: https://apps.microsoft.com/detail/9NPT2P8LKDG0?hl=zh-CN&gl=CN&mode=direct
+    about: 从微软商店直接安装正版签名的技艺宝盒 V2
+  - name: 官方网站与 10 篇新手实战图文教程
+    url: https://jiyibaohe.com/?s=github_issue
+    about: 查看完整功能演示、新手导入/修粉/排错指南与免费素材目录

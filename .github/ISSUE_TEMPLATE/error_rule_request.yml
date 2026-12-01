@@ -1,0 +1,37 @@
+name: 报错医生规则补充
+description: 把常见的 Unity / UE 报错提交给我们，收录进报错医生离线规则库
+title: "[规则补充] "
+labels: ["error-rule"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        如果你遇到某个报错在「报错医生」里还没收录，欢迎贴在这里。我们会核实常见原因和稳定解法后，通过规则库热更新推送给所有用户。
+  - type: dropdown
+    id: engine
+    attributes:
+      label: 所属引擎
+      options:
+        - Unity
+        - Unreal Engine
+    validations:
+      required: true
+  - type: textarea
+    id: error_log
+    attributes:
+      label: 核心报错原文（建议使用软件内「一键复制精简报错」脱敏后粘贴）
+      placeholder: 例如：error CS0246: The type or namespace name 'Universal' could not be found
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 触发场景（在做什么操作时出现的）
+      placeholder: 例如：往 Built-in 项目导入了一个 URP 素材包后，打开 Unity 卡进 Safe Mode
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: 你已验证有效的解决办法（可选）
+      placeholder: 如果你已经解决了，欢迎顺手写下有效步骤，帮助后面踩同一个坑的开发者

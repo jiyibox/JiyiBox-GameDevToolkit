@@ -1,0 +1,51 @@
+name: Bug 反馈
+description: 反馈技艺宝盒 V2 使用过程中的异常、闪退或识别不准问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交日志或截图前，请先确认已遮挡或使用软件内「脱敏复制」隐藏本机盘符与个人目录名。
+  - type: input
+    id: app_version
+    attributes:
+      label: 技艺宝盒版本
+      description: 可在软件左下角「设置」页面查看
+      placeholder: 例如：V2.0.0（微软商店版）
+    validations:
+      required: true
+  - type: dropdown
+    id: engine
+    attributes:
+      label: 涉及的游戏引擎 / 模块
+      options:
+        - Unity（导入 / 修粉 / 切管线）
+        - Unreal Engine（导入 / 日志诊断）
+        - 我的素材库（入库 / 搜索 / 详情）
+        - 报错医生
+        - 工具箱（PBR / 法线 / TMP / 图标 / Steam 图等）
+        - 项目缓存清理 / 发现页 / 其他
+    validations:
+      required: true
+  - type: input
+    id: engine_version
+    attributes:
+      label: 引擎与渲染管线版本（如涉及）
+      placeholder: 例如：Unity 2022.3.62f3 URP 14 / UE 5.4
+  - type: textarea
+    id: repro
+    attributes:
+      label: 问题现象与复现步骤
+      description: 请尽量写明你点了什么、预期发生什么、实际发生了什么
+      placeholder: |
+        1. 打开「...」页面
+        2. 点击「...」
+        3. 出现异常：...
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息（脱敏报错文本或截图）
+      description: 如有报错文本或界面截图，可以直接贴在这里

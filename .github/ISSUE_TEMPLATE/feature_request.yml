@@ -1,0 +1,28 @@
+name: 功能建议 / 新素材需求
+description: 提出新工具建议、体验改进，或希望发现页整理哪类 CC0 免费可商用素材
+title: "[建议] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: 建议类型
+      options:
+        - 现有功能体验改进
+        - 离线工具箱新小工具
+        - 发现页免费可商用素材许愿（仅限 CC0 / CC-BY / MIT 权威开源素材）
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你日常遇到什么具体场景？
+      description: 讲清你在做项目时的实际操作步骤，方便我们判断是否适合做成离线本地功能
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你期望的处理方式
+      placeholder: 描述你理想中的输入和输出结果
