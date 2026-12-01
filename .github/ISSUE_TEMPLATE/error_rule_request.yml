@@ -20,7 +20,7 @@ body:
     id: error_log
     attributes:
       label: 核心报错原文（建议使用软件内「一键复制精简报错」脱敏后粘贴）
-      placeholder: 例如：error CS0246: The type or namespace name 'Universal' could not be found
+      placeholder: "例如：error CS0246: The type or namespace name 'Universal' could not be found"
     validations:
       required: true
   - type: textarea
